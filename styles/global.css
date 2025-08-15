@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+    Unidades de medidas:
+        - Significado da medida 'em': Baseia-se na unidade de medida do elemento pai. Ou seja, supondo o seguinte cenário
+            <div>
+                <p>Olá mundo!</p>
+            </div>
+        
+        Se definimos que elementos na <div> irão possuir o tamanho de '20px' e na estilização da tag <p> fazemos:
+            p {
+                1em;
+            }
+        
+        Então isto significa que os elementos dentro da tag <p> terão também '20px' de tamanho!
+        A unidade 'em' indica que o elemento atual e seus conteúdos irão utilizar como base o elemento pai para referência de tamanho.
+
+        - Significado da media 'rem': Segue a mesma ideia básica da unidade 'em' porém usa como base a medida definida diretamente na raíz (':root') da página.
+        No caso, as configurações do navegador.
+*/
+
+:root {
+    --font-family: 'Poppins', sans-serif;
+    --text: 400 1rem/1.5 var(--font-family);
+    --text-sm: 400 0.875rem/1.4 var(--font-family);
+
+    --text-primary: #292524;
+    --text-secondary: #57534E;
+    --text-tertiary: #8F8881;
+    --text-highlight: #E43A12;
+
+    --surface-primary: #FFFFFF;
+    --surface-secondary: #FEE7D6;
+
+    --stroke-default: #D6D3D1;
+    --stroke-highlight: #F3541C;
+    --semantic-error: #DC2626;
+}
