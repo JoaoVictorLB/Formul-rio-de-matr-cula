@@ -23,8 +23,10 @@ label + .radio-wrapper {
     input,
     input:focus,
     input:hover {
-        all: unset; /* Remove todas as configurações padrões de um campo (input) */
+        /* Remove todas as configurações padrões de um campo (input) */
+        all: unset;
         position: absolute;
+        /* Garante que o input ocupará todo o espaço disponível do seu elemento pai */
         inset: 0;
     }
 
